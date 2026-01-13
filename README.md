@@ -4,7 +4,7 @@ A C++ library witch can steer all. This Library can be used on PC and microproce
 
 The library was created by Stanisław Mazurski.
 
-doxygen doc: 
+doxygen doc: https://staszekma.github.io/PO2025/
 
 # About
 The library is project for the "Object-oriented programming languages" course at AGH in Cracow.
