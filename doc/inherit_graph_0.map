@@ -1,0 +1,6 @@
+<map id="Graphical Class Hierarchy" name="Graphical Class Hierarchy">
+<area shape="rect" id="node1" href="$classsm_1_1Component.html" title="Parent class for all PID regulator components. *methods *constructors *destructor *getters *setters *..." alt="" coords="5,56,168,83"/>
+<area shape="rect" id="node2" href="$classsm_1_1Div.html" title="Differencial component of PID regulator." alt="" coords="216,5,327,32"/>
+<area shape="rect" id="node3" href="$classsm_1_1Int.html" title="Integral component of PID regulator." alt="" coords="219,56,324,83"/>
+<area shape="rect" id="node4" href="$classsm_1_1Pro.html" title="Proportional component of PID regulator." alt="" coords="217,107,326,133"/>
+</map>

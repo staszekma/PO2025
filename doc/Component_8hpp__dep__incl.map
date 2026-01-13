@@ -1,0 +1,7 @@
+<map id="include/sm/Component.hpp" name="include/sm/Component.hpp">
+<area shape="rect" id="node1" title="Parent class for all PID components." alt="" coords="249,5,449,32"/>
+<area shape="rect" id="node2" href="$D__component_8hpp.html" title="Diferencial component of PID regulator." alt="" coords="5,80,220,107"/>
+<area shape="rect" id="node4" href="$I__component_8hpp.html" title="integral component of PID regulator" alt="" coords="244,80,453,107"/>
+<area shape="rect" id="node5" href="$P__component_8hpp.html" title="Proportional component of PID regulator." alt="" coords="478,80,691,107"/>
+<area shape="rect" id="node3" href="$PIDreg_8hpp.html" title="Main interface of PID regulator." alt="" coords="265,155,433,181"/>
+</map>

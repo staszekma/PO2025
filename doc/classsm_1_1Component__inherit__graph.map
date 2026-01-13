@@ -1,0 +1,6 @@
+<map id="sm::Component&lt; T &gt;" name="sm::Component&lt; T &gt;">
+<area shape="rect" id="node1" title="Parent class for all PID regulator components. *methods *constructors *destructor *getters *setters *..." alt="" coords="111,5,274,32"/>
+<area shape="rect" id="node2" href="$classsm_1_1Div.html" title="Differencial component of PID regulator." alt="" coords="5,80,116,107"/>
+<area shape="rect" id="node3" href="$classsm_1_1Int.html" title="Integral component of PID regulator." alt="" coords="140,80,245,107"/>
+<area shape="rect" id="node4" href="$classsm_1_1Pro.html" title="Proportional component of PID regulator." alt="" coords="270,80,379,107"/>
+</map>
