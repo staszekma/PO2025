@@ -1,0 +1,3 @@
+/home/stanislaw/Pulpit/AGH/programowanie obiektowe/PIDreg/examples/build/CMakeFiles/PID_demo.dir
+/home/stanislaw/Pulpit/AGH/programowanie obiektowe/PIDreg/examples/build/CMakeFiles/edit_cache.dir
+/home/stanislaw/Pulpit/AGH/programowanie obiektowe/PIDreg/examples/build/CMakeFiles/rebuild_cache.dir
